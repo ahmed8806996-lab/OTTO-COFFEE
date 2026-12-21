@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OTTO Speciality Coffee – Menu</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top" id="top">
+  <a class="logo" href="#top"><b>OTTO</b><small data-t="tag">SPECIALITY COFFEE</small></a>
+  <div class="hdr-r"><div class="lang" role="group" aria-label="Language / اللغة"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="ar" aria-pressed="false">عربي</button></div><button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button></div>
+  <nav id="nav" hidden><a href="#top" data-t="home">Home</a><a href="#menu" data-t="menu">Menu</a></nav>
+</header>
+
+<main>
+<div id="home">
+  <section class="panel">
+    <h1 data-t="h1">Your daily cup,<br>made with care</h1>
+    <p class="lead" data-t="lead">Hot, iced and blended drinks with fresh bites, all day.</p>
+    <a class="btn" href="#menu" data-t="cta">View menu</a>
+    <div class="art">
+      <svg viewBox="0 0 200 230" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".55"><path d="M72 14q12 14 0 28"/><path d="M102 6q12 14 0 28"/><path d="M132 14q12 14 0 28"/></g>
+        <path d="M30 64h140a8 8 0 0 1 8 8v6a6 6 0 0 1-6 6H28a6 6 0 0 1-6-6v-6a8 8 0 0 1 8-8z" fill="#e9d3b4"/>
+        <path d="M38 84h124l-14 124a14 14 0 0 1-14 12H66a14 14 0 0 1-14-12z" fill="currentColor"/>
+        <path d="M46 124h108l-6 58H52z" fill="#d9a85b"/>
+        <circle cx="100" cy="153" r="17" fill="#5a3327"/>
+        <path d="M100 142c8 6 8 16 0 22-8-6-8-16 0-22z" fill="#d9a85b"/>
+      </svg>
+      <div class="badge" data-t="badge">Freshly brewed<br>all day</div>
+    </div>
+    <svg class="wave" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V28C60 4 120 6 200 30s140 18 200-6V60z"/></svg>
+  </section>
+
+  <section class="menu" id="menu">
+    <h2 class="big" data-t="menu">Menu</h2>
+    <p class="sub" data-t="sub">Fresh drinks and sweet bites</p>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input id="q" type="search" placeholder="Search for a drink…" autocomplete="off" aria-label="Search the menu">
+    </label>
+    <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+    <div id="list"></div>
+    <p id="none" hidden></p>
+  </section>
+</div>
+  <section id="product" hidden>
+    <a class="back" href="#menu" data-t="backTop">← Menu</a>
+    <div class="pv">
+      <div class="pimg" id="pimg"></div>
+      <div class="ptxt">
+        <p class="eyebrow" id="pcat"></p>
+        <h2 id="pname"></h2>
+        <p class="accent" id="ptag"></p>
+        <ol class="specs" id="pspecs"></ol>
+        <div class="buy"><p class="pprice"><span data-t="cur">AED</span> <b id="pp"></b></p><a class="back-btn" href="#menu" data-t="backBtn">Back to menu</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><p data-t="prices">Prices in AED</p><a class="tt" href="https://www.tiktok.com/@k_ilj0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 6.9a4.9 4.9 0 0 1-3-1.2 4.9 4.9 0 0 1-1.5-3h-3.2v12.4a2.7 2.7 0 1 1-1.9-2.6V9.2a6 6 0 1 0 5.1 5.9V9.4a8 8 0 0 0 4.5 1.4z"/></svg><span data-t="tiktok">TikTok</span> <bdi dir="ltr">@k_ilj0</bdi></a></footer>
+
+<script src="data/menu.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
